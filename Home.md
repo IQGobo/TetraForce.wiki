@@ -57,3 +57,4 @@ Future player's manual and game references
 * [[Bestiary|bestiary]]
 * [[Items|items]]
 * [[Quick start on how to edit the game and contribute with Godot|godotprimer]]
+
