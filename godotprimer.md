@@ -9,6 +9,8 @@ Now you are able to boot up Godot, which opens up the Project Manager. Click the
 
 That will open the project in the Godot Editor. Don't be scared, you are just looking for the triangle shaped "play" button in the top right corner, or simply hit the F5 key to start the game. Have fun!
 
+If you experience stutters or even temporary freezes, try to change the graphics mode. Some devices will favor one over the other, so try both GLES2 and GLES3. You can change the selected mode in the top right corner of the editor, further to the right from the play button.
+
 # I want to contribute to the game
 That's great! Here are a few steps to help you hit the ground running.
 
